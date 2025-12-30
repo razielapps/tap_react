@@ -96,7 +96,7 @@ frontend/
 
 1. **Generate the project:**
 ```bash
-python3 generate_react_boilerplate.py
+python3 tap_react.py
 ```
 
 2. **Navigate to frontend:**
